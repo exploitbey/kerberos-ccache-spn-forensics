@@ -1,0 +1,7 @@
+ccache_okuyucu
+ccache_okuyucu.exe
+test_biletleri/
+*.ccache
+*.o
+__pycache__/
+*.pyc
